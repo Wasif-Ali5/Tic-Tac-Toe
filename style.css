@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+@media (max-width: 500px) {
+
+
+}
+body {
+    /*background-color: #548687;*/
+    text-align: center;
+    position: relative;
+}
+
+.background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("back3.jfif");
+    background-size: cover;
+    filter: blur(5px); /* Add this to blur the background image */
+    z-index: -1; 
+}
+h2 {
+    margin-bottom: 1rem;
+    font-weight: 700;
+    font-size: 7vmin;
+    font-family: 'Times New Roman', Times, serif;
+    color: #ffa700;
+}
+.container {
+    height: 70vh;
+    width: 90vw; /* Changed from 100% to 90vw for mobile devices */
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.95rem;
+}
+
+.box{
+    height: 12vmin;
+    width: 12vmin;
+   border-radius: 0.95rem;
+   border: none;
+   box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+   font-size: 8vmin;
+   color: #b0413e;
+   background-color: #ffffc7;
+}
+#reset-btn {
+    padding: 1rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #be254a;
+    border-radius: 1rem;
+    color: #fff;
+    border: none;
+}
+.msg-container {
+    height: 80vmin;
+    width: 80vw;
+    margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 4rem;
+}
+.msg {
+    color: #fff;
+    /*background-color: #fff ;
+    border-radius: 2rem;
+    height: 3.5rem;
+    padding: 1rem;
+    width: 40%;*/
+    font-size: 8vmin;
+    font-weight: 700;
+}
+#new-btn {
+    padding: 1rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #be254a;
+    border-radius: 1rem;
+    color: #fff;
+    border: none;
+}
+.hide {
+    display: none;
+}
